@@ -6,6 +6,7 @@ langchain-openai>=0.1.0
 
 # OpenAI
 openai>=1.30.0 
+langchain-groq
 
 # Tavily Search Tool
 tavily-python>=0.3.0
@@ -41,3 +42,5 @@ pydantic>=2.5.0
 
 # Optional (for advanced parsing / HTML cleanup)
 html5lib>=1.1
+
+streamlit
